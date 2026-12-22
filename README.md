@@ -14,8 +14,6 @@
 
 # 📡🧠 LLM Bridge
 
-**Website:** [maxhayim.github.io/meshmonitor-llm-bridge](https://maxhayim.github.io/meshmonitor-llm-bridge/)
-
 **LLM Bridge** is a MeshMonitor script that enables interaction with your chosen Large Language Model (OpenClaw, Ollama, OpenAI-compatible APIs, etc.) over [**Meshtastic**](https://meshtastic.org/), [**MeshCore**](https://meshcore.io/), and any other mesh network MeshMonitor supports.
 
 Each user runs their own instance and connects it to the LLM provider of their choice.
